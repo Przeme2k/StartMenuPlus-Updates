@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datenschutzerklärung – StartMenuPlus</title>
+  <meta name="description" content="Datenschutzerklärung der Windows-App StartMenuPlus.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p><a href="./">← StartMenuPlus</a></p>
+  <h1>Datenschutzerklärung</h1>
+  <p class="muted">Stand: 4. Dezember 2026</p>
+
+  <div class="box">
+    <b>Kurz gesagt:</b> StartMenuPlus läuft nur auf deinem PC. Der Entwickler bekommt keine Daten von dir –
+    keine Analyse, kein Tracking, keine Werbung, kein eigener Server.
+  </div>
+
+  <h2>1. Verantwortlich und Kontakt</h2>
+  <p>Entwickler von StartMenuPlus (GitHub: <a href="https://github.com/Przeme2k">Przeme2k</a>)<br>
+    E-Mail: <a href="mailto:filipek.przemek@googlemail.com">filipek.przemek@googlemail.com</a></p>
+
+  <h2>2. Was auf deinem PC gespeichert wird</h2>
+  <ul>
+    <li>Einstellungen im Ordner <code>%APPDATA%\StartMenuPlus</code>: Anordnung von Kacheln und Ordnern, Farben,
+      angeheftete Apps und wie oft du Apps über StartMenuPlus gestartet hast.</li>
+    <li>Zugangsdaten für verbundene Kalender (Google-Anmeldung, Apple-App-Passwort) – verschlüsselt mit dem
+      Windows-Datenschutz (DPAPI). Nur dein Windows-Benutzerkonto kann sie entschlüsseln.</li>
+    <li>Für „Meistverwendet“ liest die App die Startzählung, die Windows selbst führt. Diese Angaben bleiben auf dem PC.</li>
+  </ul>
+  <p>Nichts davon wird an den Entwickler oder an andere gesendet.</p>
+
+  <h2>3. Google Kalender (nur wenn du ihn verbindest)</h2>
+  <p>Mit „Mit Google verbinden“ meldest du dich auf der Seite von Google an. StartMenuPlus erhält dabei nie dein
+    Passwort, sondern nur eine Erlaubnis (Token) für diese Rechte:</p>
+  <ul>
+    <li><code>calendar.readonly</code> – deine Kalender und Termine lesen, um sie im Kalender an der Uhr anzuzeigen.</li>
+    <li><code>calendar.events</code> – Termine anlegen, wenn du im Fenster „Neuer Termin“ auf Speichern drückst.
+      Bestehende Termine ändert oder löscht die App nicht.</li>
+    <li><code>openid</code>, <code>email</code> – deine E-Mail-Adresse, um das verbundene Konto in den Einstellungen anzuzeigen.</li>
+  </ul>
+  <p><b>Speicherung:</b> Auf deinem PC liegen nur die E-Mail-Adresse und das Anmelde-Token (verschlüsselt, siehe oben).
+    Termine hält die App nur im Arbeitsspeicher und lädt sie etwa alle 15 Minuten neu.</p>
+  <p><b>Weitergabe:</b> Die Daten gehen direkt zwischen deinem PC und den Servern von Google hin und her. Sie werden an
+    niemanden weitergegeben, nicht für Werbung verwendet, nicht verkauft und von keinem Menschen gelesen.</p>
+  <p>Die Nutzung und Weitergabe von Informationen, die StartMenuPlus über Google-APIs erhält, entspricht der
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+    einschließlich der Anforderungen zur eingeschränkten Nutzung („Limited Use“).</p>
+  <p><b>Zugriff entziehen:</b> In StartMenuPlus unter Einstellungen → Kalender auf „Trennen“ klicken (die App widerruft
+    das Token dann auch bei Google) oder in deinem Google-Konto unter
+    <a href="https://myaccount.google.com/permissions">Drittanbieter-Apps mit Kontozugriff</a>.</p>
+
+  <h2>4. Apple iCloud (nur wenn du es verbindest)</h2>
+  <p>Für iCloud-Termine speichert die App deine Apple-ID und ein app-spezifisches Passwort (verschlüsselt, siehe oben)
+    und verbindet sich direkt mit <code>caldav.icloud.com</code>. Bei der Anmeldung per QR-Code öffnet dein iPhone eine
+    kleine Seite auf deinem PC im eigenen WLAN; die Daten werden dabei verschlüsselt übertragen und der Code ist nur
+    15 Minuten gültig. Zugriff entziehen: „Trennen“ in den Einstellungen und das App-Passwort unter
+    <a href="https://account.apple.com/account/manage">account.apple.com</a> löschen.</p>
+
+  <h2>5. Kalender-Link</h2>
+  <p>Trägst du einen Kalender-Link (.ics / webcal) ein, lädt die App ihn etwa alle 15 Minuten direkt beim Anbieter des Links.</p>
+
+  <h2>6. Updates</h2>
+  <p>Alle 6 Stunden lädt die App eine kleine Datei (<code>update.json</code>) von GitHub, um nach einer neuen Version
+    zu suchen. Dabei sieht GitHub technisch bedingt deine IP-Adresse
+    (<a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutz von GitHub</a>).
+    Weitere Daten werden nicht gesendet.</p>
+
+  <h2>7. Diese Website</h2>
+  <p>Diese Seiten liegen bei GitHub Pages. GitHub verarbeitet dabei technisch nötige Zugriffsdaten wie die IP-Adresse.
+    Die Seiten setzen keine Cookies und laden keine Skripte oder Schriften von Dritten.</p>
+
+  <h2>8. Deine Rechte</h2>
+  <p>Weil der Entwickler keine Daten von dir speichert, gibt es bei ihm nichts zu löschen oder herauszugeben. Deine
+    Daten auf dem PC entfernst du, indem du StartMenuPlus deinstallierst und den Ordner
+    <code>%APPDATA%\StartMenuPlus</code> löschst. Deine Rechte nach der DSGVO (z. B. Auskunft, Löschung, Beschwerde bei
+    einer Datenschutz-Aufsichtsbehörde) bleiben davon unberührt. Fragen gern an die E-Mail-Adresse oben.</p>
+
+  <h2>9. Änderungen</h2>
+  <p>Ändert sich etwas an der App, das den Datenschutz betrifft, wird diese Seite angepasst. Das Datum oben zeigt den Stand.</p>
+
+  <h2 id="english">Summary in English</h2>
+  <p>StartMenuPlus is a Windows 11 start menu and taskbar that runs entirely on your PC. The developer does not
+    collect any data: no analytics, no tracking, no ads, no own server. If you connect Google Calendar, the app uses
+    <code>calendar.readonly</code> to show your events, <code>calendar.events</code> only to create events you save
+    yourself, and your e-mail address to show which account is connected. Data goes directly between your PC and
+    Google; only an encrypted token and your e-mail address are stored locally (Windows DPAPI). Google user data is not
+    shared with anyone, not used for advertising, not sold and not read by humans.
+    StartMenuPlus' use and transfer of information received from Google APIs adheres to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+    including the Limited Use requirements. Revoke access with “Trennen” (Disconnect) in the settings or at
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+    Contact: <a href="mailto:filipek.przemek@googlemail.com">filipek.przemek@googlemail.com</a></p>
+
+  <footer>
+    <a href="./">StartMenuPlus</a> · <a href="https://github.com/Przeme2k/StartMenuPlus-Updates">GitHub</a>
+  </footer>
+</main>
+</body>
+</html>
