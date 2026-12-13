@@ -11,7 +11,7 @@
 <main>
   <p><a href="./">← StartMenuPlus</a></p>
   <h1>Datenschutzerklärung</h1>
-  <p class="muted">Stand: 4. Dezember 2026</p>
+  <p class="muted">Stand: 13. Dezember 2026</p>
 
   <div class="box">
     <b>Kurz gesagt:</b> StartMenuPlus läuft nur auf deinem PC. Der Entwickler bekommt keine Daten von dir –
@@ -37,8 +37,8 @@
     Passwort, sondern nur eine Erlaubnis (Token) für diese Rechte:</p>
   <ul>
     <li><code>calendar.readonly</code> – deine Kalender und Termine lesen, um sie im Kalender an der Uhr anzuzeigen.</li>
-    <li><code>calendar.events</code> – Termine anlegen, wenn du im Fenster „Neuer Termin“ auf Speichern drückst.
-      Bestehende Termine ändert oder löscht die App nicht.</li>
+    <li><code>calendar.events</code> – Termine anlegen, ändern oder löschen, nur wenn du das selbst tust (Fenster
+      „Neuer Termin“ bzw. „Termin bearbeiten“). Von sich aus ändert oder löscht die App keine Termine.</li>
     <li><code>openid</code>, <code>email</code> – deine E-Mail-Adresse, um das verbundene Konto in den Einstellungen anzuzeigen.</li>
   </ul>
   <p><b>Speicherung:</b> Auf deinem PC liegen nur die E-Mail-Adresse und das Anmelde-Token (verschlüsselt, siehe oben).
@@ -84,7 +84,7 @@
   <h2 id="english">Summary in English</h2>
   <p>StartMenuPlus is a Windows 11 start menu and taskbar that runs entirely on your PC. The developer does not
     collect any data: no analytics, no tracking, no ads, no own server. If you connect Google Calendar, the app uses
-    <code>calendar.readonly</code> to show your events, <code>calendar.events</code> only to create events you save
+    <code>calendar.readonly</code> to show your events, <code>calendar.events</code> only to create, change or delete events when you do so
     yourself, and your e-mail address to show which account is connected. Data goes directly between your PC and
     Google; only an encrypted token and your e-mail address are stored locally (Windows DPAPI). Google user data is not
     shared with anyone, not used for advertising, not sold and not read by humans.
